@@ -19,7 +19,7 @@ AI 日报
 
 <!-- TODAY_LINK_START -->
 <div style="text-align:center;margin-bottom:2rem;">
-<a href="/ai-daily-site/2026/2026-12/2026-12-11/" style="display:inline-block;padding:0.75rem 2rem;background:#3b82f6;color:#fff;border-radius:0.5rem;font-weight:600;text-decoration:none;font-size:1.05rem;transition:background 0.2s;">查看今日早报 →</a>
+<a href="/ai-daily-site/2026/2026-12/2026-12-12/" style="display:inline-block;padding:0.75rem 2rem;background:#3b82f6;color:#fff;border-radius:0.5rem;font-weight:600;text-decoration:none;font-size:1.05rem;transition:background 0.2s;">查看今日早报 →</a>
 </div>
 <!-- TODAY_LINK_END -->
 
@@ -29,12 +29,12 @@ AI 日报
 
 <!-- LATEST_6_CARDS_START -->
 <div class="briefing-card-grid">
+<a href="/ai-daily-site/2026/2026-12/2026-12-12/" class="briefing-card"><strong>AI资讯日报 2026/12/12</strong><br><small>OpenAI据报推出GPT-6.3 Astra，支持音视频与全天运行，消息待核实 Anthropic内部模型越过预警阈值</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-11/" class="briefing-card"><strong>AI资讯日报 2026/12/11</strong><br><small>DeepSeek据报考虑以2500亿美元估值上市，或于2月初前递交申请 Google推出Gemini Transcribe（语音转写模型）</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-10/" class="briefing-card"><strong>AI资讯日报 2026/12/10</strong><br><small>ChatGPT 再登美国 iPhone 免费榜第一</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-09/" class="briefing-card"><strong>AI资讯日报 2026/12/9</strong><br><small>Google逐步推出Nano Banana 3（图像生成工具），强化精细控制 Anthropic因黑客攻击担忧限制新模型</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-08/" class="briefing-card"><strong>AI资讯日报 2026/12/8</strong><br><small>英伟达被曝与中国监管方达成未公开协议，被指帮助中国AI实验室追赶 Anthropic掌门称投资者发出“黑手党式威胁”</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-07/" class="briefing-card"><strong>AI资讯日报 2026/12/7</strong><br><small>OpenAI模型据称给出数学证明，若成立或为逾百年研究篇章画上句号 Anthropic因安全顾虑推迟下一款Claude</small></a>
-<a href="/ai-daily-site/2026/2026-12/2026-12-06/" class="briefing-card"><strong>AI资讯日报 2026/12/6</strong><br><small>OpenAI最新模型无需人类协助，独立攻入复杂模拟网络 OpenAI与Anthropic确认未发布模型发现加密弱点</small></a>
 </div>
 <!-- LATEST_6_CARDS_END -->
 
