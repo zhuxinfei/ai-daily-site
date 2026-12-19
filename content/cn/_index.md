@@ -19,7 +19,7 @@ AI 日报
 
 <!-- TODAY_LINK_START -->
 <div style="text-align:center;margin-bottom:2rem;">
-<a href="/ai-daily-site/2026/2026-12/2026-12-18/" style="display:inline-block;padding:0.75rem 2rem;background:#3b82f6;color:#fff;border-radius:0.5rem;font-weight:600;text-decoration:none;font-size:1.05rem;transition:background 0.2s;">查看今日早报 →</a>
+<a href="/ai-daily-site/2026/2026-12/2026-12-19/" style="display:inline-block;padding:0.75rem 2rem;background:#3b82f6;color:#fff;border-radius:0.5rem;font-weight:600;text-decoration:none;font-size:1.05rem;transition:background 0.2s;">查看今日早报 →</a>
 </div>
 <!-- TODAY_LINK_END -->
 
@@ -29,12 +29,12 @@ AI 日报
 
 <!-- LATEST_6_CARDS_START -->
 <div class="briefing-card-grid">
+<a href="/ai-daily-site/2026/2026-12/2026-12-19/" class="briefing-card"><strong>AI资讯日报 2026/12/19</strong><br><small>OpenAI优化Etched（模型推理芯片），28小时逼近预估性能上限 微软将抗量子加密迁移期限提前至2027年底</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-18/" class="briefing-card"><strong>AI资讯日报 2026/12/18</strong><br><small>OpenAI探索“动态怪异机器编程”，让人工智能实时调整网络攻击 Claude新增语音触发任务</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-17/" class="briefing-card"><strong>AI资讯日报 2026/12/17</strong><br><small>Google将支付创纪录的10亿美元，学校获准关闭搜索中的人工智能功能 美国多州起诉OpenAI、Anthropic等公司</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-16/" class="briefing-card"><strong>AI资讯日报 2026/12/16</strong><br><small>OpenAI推出Skydive（电脑操控工具），语音指挥即可实时操作电脑 可灵Kling 4.</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-14/" class="briefing-card"><strong>AI资讯日报 2026/12/14</strong><br><small>Claude Design（设计协作产品）将于12月14日关闭，用户须尽快导出资料 OpenAI新模型20分钟学会操作机器人缩微胶片扫描仪</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-13/" class="briefing-card"><strong>AI资讯日报 2026/12/13</strong><br><small>Anthropic新论文：几乎所有情景指向2029年前AI能力爆发 OpenAI据报营收增长明显放缓</small></a>
-<a href="/ai-daily-site/2026/2026-12/2026-12-12/" class="briefing-card"><strong>AI资讯日报 2026/12/12</strong><br><small>OpenAI据报推出GPT-6.3 Astra，支持音视频与全天运行，消息待核实 Anthropic内部模型越过预警阈值</small></a>
 </div>
 <!-- LATEST_6_CARDS_END -->
 
