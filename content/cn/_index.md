@@ -19,7 +19,7 @@ AI 日报
 
 <!-- TODAY_LINK_START -->
 <div style="text-align:center;margin-bottom:2rem;">
-<a href="/ai-daily-site/2027/2027-01/2027-01-01/" style="display:inline-block;padding:0.75rem 2rem;background:#3b82f6;color:#fff;border-radius:0.5rem;font-weight:600;text-decoration:none;font-size:1.05rem;transition:background 0.2s;">查看今日早报 →</a>
+<a href="/ai-daily-site/2027/2027-01/2027-01-02/" style="display:inline-block;padding:0.75rem 2rem;background:#3b82f6;color:#fff;border-radius:0.5rem;font-weight:600;text-decoration:none;font-size:1.05rem;transition:background 0.2s;">查看今日早报 →</a>
 </div>
 <!-- TODAY_LINK_END -->
 
@@ -29,12 +29,12 @@ AI 日报
 
 <!-- LATEST_6_CARDS_START -->
 <div class="briefing-card-grid">
+<a href="/ai-daily-site/2027/2027-01/2027-01-02/" class="briefing-card"><strong>AI资讯日报 2027/1/2</strong><br><small>OpenAI桌面应用被指无视退出选择，仍向服务器发送用户本地代码 Google确认在假期期间遭入</small></a>
 <a href="/ai-daily-site/2027/2027-01/2027-01-01/" class="briefing-card"><strong>AI资讯日报 2027/1/1</strong><br><small>Anthropic圣诞期间遭黑客攻击，Google调查Gemini代码失窃事件 River-1-Base（开放权重大模型）仅用60天开发，参数达2.</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-31/" class="briefing-card"><strong>AI资讯日报 2026/12/31</strong><br><small>Google母公司称Gemini代码失窃事件重大，权重是否失窃仍未说明 据报道</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-30/" class="briefing-card"><strong>AI资讯日报 2026/12/30</strong><br><small>OpenAI筹备上市，经营重点转向收入与效率，云端开发服务支持苹果应用实时预览 Google披露代码失窃事件</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-29/" class="briefing-card"><strong>AI资讯日报 2026/12/29</strong><br><small>Claude桌面端是否运行过隐藏设备检查？开源工具提供核查入口 agent-wechat（开源微信客户端）同时面向真人与智能体</small></a>
 <a href="/ai-daily-site/2026/2026-12/2026-12-28/" class="briefing-card"><strong>AI资讯日报 2026/12/28</strong><br><small>OpenAI称AI已解出千禧年大奖难题更强版本，结论仍待核实 英伟达AI芯片占全球极紫外光刻产能升至6%—9%</small></a>
-<a href="/ai-daily-site/2026/2026-12/2026-12-27/" class="briefing-card"><strong>AI资讯日报 2026/12/27</strong><br><small>Qwen（阿里大模型）被移除97%神经元，研究人员发现推理核心仍保留 Google将Gems（定制助手功能）转向Skills（技能功能）</small></a>
 </div>
 <!-- LATEST_6_CARDS_END -->
 
